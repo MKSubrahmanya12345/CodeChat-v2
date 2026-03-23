@@ -1,0 +1,24 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+:root {
+  font-family: 'JetBrains Mono', 'Fira Code', monospace;
+}
+
+body {
+  @apply bg-base-100 text-base-content antialiased tracking-tight;
+}
+
+/* ??$$$ Wizard Step Overrides */
+.step::before, .step::after {
+    @apply transition-all duration-300;
+}
+
+.step-primary {
+    @apply animate-pulse;
+}
+
+/* Chat bubble tweak */
+.chat-bubble {
+    @apply rounded-2xl p-4 shadow-sm border border-base-300;
+}
